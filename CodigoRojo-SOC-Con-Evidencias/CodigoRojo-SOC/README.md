@@ -30,11 +30,11 @@ ITSE · 2026
 
 ## Integrantes
 
-| Integrante | Rol |
+| Integrante | 
 | :--- | :--- |
-| Gabriel Casal | Por confirmar |
-| Integrante 2 | Por confirmar |
-| Integrante 3 | Por confirmar |
+| Gabriel Casal 
+| Edwin Loaiza 
+| Ameth Salcedo 
 
 ## Introducción
 
